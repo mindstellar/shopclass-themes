@@ -1,6 +1,16 @@
 {
     "aisle": [
         {
+            "downloads": 1,
+            "requires": "7.1.0",
+            "requires_php": "8.2",
+            "sha256": "adbd44cc6b5578baba6602fdddad74a8bdf517200e88f86725a6696c1004d2a7",
+            "size": 1109854,
+            "tested": null,
+            "url": "https://github.com/mindstellar/theme-aisle/releases/download/v1.4.2/aisle_1.4.2.zip",
+            "version": "1.4.2"
+        },
+        {
             "downloads": 26,
             "requires": "7.1.0",
             "requires_php": "8.2",
@@ -135,7 +145,7 @@
     ],
     "folio": [
         {
-            "downloads": 12,
+            "downloads": 13,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "f0879405815228a5a00ad69e0ee7af4666ba249b50d58172f54f7c07731a8943",
@@ -247,7 +257,7 @@
     ],
     "glance": [
         {
-            "downloads": 13,
+            "downloads": 15,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "ae522178af5f9113d1be5f22104728cd203449a567bca6ca5244c69dd24f9510",
@@ -319,7 +329,7 @@
     ],
     "storefront": [
         {
-            "downloads": 98,
+            "downloads": 128,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "cf45b6cd94d5bf5619512cd131706fdc3004c6da91d640ead0b4945756af95c5",
@@ -329,7 +339,7 @@
             "version": "2.7.0"
         },
         {
-            "downloads": 90,
+            "downloads": 91,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "fc9c9fb2e69c7fd15ccd8642cc7bc3534ec851ab18a3c4f12cd5c945563969ca",
