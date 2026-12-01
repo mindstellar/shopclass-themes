@@ -1,7 +1,7 @@
 {
     "aisle": [
         {
-            "downloads": 1,
+            "downloads": 4,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "adbd44cc6b5578baba6602fdddad74a8bdf517200e88f86725a6696c1004d2a7",
@@ -225,7 +225,7 @@
             "version": "0.4.2"
         },
         {
-            "downloads": 73,
+            "downloads": 74,
             "requires": "6.3.0",
             "requires_php": "8.0",
             "sha256": "58cf62f41f25f808a8207230904d2729d9aa9086dc29fda5be63c7fbc59769f8",
