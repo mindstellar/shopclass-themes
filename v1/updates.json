@@ -83,7 +83,7 @@
     ],
     "bender": [
         {
-            "downloads": 17,
+            "downloads": 18,
             "requires": "6.0.0",
             "requires_php": "8.0",
             "sha256": "40263896bc143e6c8525cc099771e493f10cf68878985183ef6b783a178cb00b",
@@ -329,7 +329,7 @@
     ],
     "storefront": [
         {
-            "downloads": 128,
+            "downloads": 170,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "cf45b6cd94d5bf5619512cd131706fdc3004c6da91d640ead0b4945756af95c5",
