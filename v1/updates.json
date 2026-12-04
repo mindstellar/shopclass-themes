@@ -4,6 +4,16 @@
             "downloads": 4,
             "requires": "7.1.0",
             "requires_php": "8.2",
+            "sha256": "e0439c0ca708ee41300f85c68e50a8127ad9cba7763b7e770b41805896f076bd",
+            "size": 1150362,
+            "tested": null,
+            "url": "https://github.com/mindstellar/theme-aisle/releases/download/v1.4.3/aisle_1.4.3.zip",
+            "version": "1.4.3"
+        },
+        {
+            "downloads": 11,
+            "requires": "7.1.0",
+            "requires_php": "8.2",
             "sha256": "adbd44cc6b5578baba6602fdddad74a8bdf517200e88f86725a6696c1004d2a7",
             "size": 1109854,
             "tested": null,
@@ -83,7 +93,7 @@
     ],
     "bender": [
         {
-            "downloads": 18,
+            "downloads": 21,
             "requires": "6.0.0",
             "requires_php": "8.0",
             "sha256": "40263896bc143e6c8525cc099771e493f10cf68878985183ef6b783a178cb00b",
@@ -145,7 +155,7 @@
     ],
     "folio": [
         {
-            "downloads": 13,
+            "downloads": 14,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "f0879405815228a5a00ad69e0ee7af4666ba249b50d58172f54f7c07731a8943",
@@ -329,7 +339,17 @@
     ],
     "storefront": [
         {
-            "downloads": 170,
+            "downloads": 9,
+            "requires": "7.0.0",
+            "requires_php": "8.0",
+            "sha256": "36aaaa64fb4c518390b31cfdb3db657bdba166ca8c350fd7a37d59e255a84d0f",
+            "size": 388237,
+            "tested": "7.1.0",
+            "url": "https://github.com/mindstellar/theme-storefront/releases/download/v2.7.1/storefront_2.7.1.zip",
+            "version": "2.7.1"
+        },
+        {
+            "downloads": 181,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "cf45b6cd94d5bf5619512cd131706fdc3004c6da91d640ead0b4945756af95c5",
@@ -439,7 +459,7 @@
             "version": "2.1.1"
         },
         {
-            "downloads": 56,
+            "downloads": 57,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "af39f9ac972ebc25e73a1ffcc7d76784198f512214c0aa485544ade0e6846c84",
@@ -517,16 +537,6 @@
             "tested": "6.4",
             "url": "https://github.com/mindstellar/theme-storefront/releases/download/v1.3.4/storefront_1.3.4.zip",
             "version": "1.3.4"
-        },
-        {
-            "downloads": 50,
-            "requires": "6.0.0",
-            "requires_php": "8.0",
-            "sha256": "94fc61c7bdf6cc39a7da174fe6e52ce0da12c66eb42b2535dd8194771693bdec",
-            "size": 366423,
-            "tested": "6.4",
-            "url": "https://github.com/mindstellar/theme-storefront/releases/download/v1.3.3/storefront_1.3.3.zip",
-            "version": "1.3.3"
         }
     ]
 }

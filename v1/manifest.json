@@ -1,8 +1,8 @@
 {
-    "core_version": "7.1.0.rc4",
-    "generated_at": "2026-11-29T03:52:23Z",
+    "core_version": "7.1.2",
+    "generated_at": "2026-12-04T11:16:21Z",
     "package_count": 5,
-    "resolved_version_count": 52,
+    "resolved_version_count": 53,
     "schema_version": "1",
     "type": "theme"
 }
