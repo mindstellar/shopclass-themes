@@ -111,6 +111,8 @@ jobs:
         # The core version found above, not the release published last: a 7.0.x patch
         # published after a 7.1 beta would otherwise bring the older builder.
         # 0.0.0 means no core release was found; the newest bundle is then the best guess.
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           REF="${{ steps.core-version.outputs.version }}"
           [ "$REF" = "0.0.0" ] && REF=""
