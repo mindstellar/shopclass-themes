@@ -1,6 +1,16 @@
 {
     "aisle": [
         {
+            "downloads": 0,
+            "requires": "7.1.0",
+            "requires_php": "8.2",
+            "sha256": "d368fdf7f1ff3abda915121f1cdc096ffa1d4e5d880b26ebb57026d4c8f0ba19",
+            "size": 1151552,
+            "tested": null,
+            "url": "https://github.com/mindstellar/theme-aisle/releases/download/v1.4.4/aisle_1.4.4.zip",
+            "version": "1.4.4"
+        },
+        {
             "downloads": 8,
             "requires": "7.1.0",
             "requires_php": "8.2",
@@ -339,7 +349,7 @@
     ],
     "storefront": [
         {
-            "downloads": 0,
+            "downloads": 3,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "5effdd44543f7382b35574fffa42a79d7de3fded44b63d6a903e9e6d74768da8",
