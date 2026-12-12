@@ -18,6 +18,7 @@
     ],
     "modes_declared": true,
     "name": "storefront",
+    "parent_theme": null,
     "requires_min": "6.0.0",
     "screenshots": [],
     "short_description": "The bundled default Shopclass theme since 6.0.0 — a modern, responsive, vanilla-JS classifieds front end with automatic RTL and WCAG 2.1 AA contrast.",

@@ -17,6 +17,7 @@
     ],
     "modes_declared": true,
     "name": "folio",
+    "parent_theme": null,
     "requires_min": "6.3.0",
     "screenshots": [],
     "short_description": "A typography-first Shopclass theme built on native HTML5 elements — one hand-written stylesheet, eight lines of JavaScript, no build step.",

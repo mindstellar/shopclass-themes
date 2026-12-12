@@ -16,6 +16,7 @@
     ],
     "modes_declared": false,
     "name": "bender",
+    "parent_theme": null,
     "requires_min": "6.0.0",
     "screenshots": [],
     "short_description": "The legacy default Shopclass theme, replaced by Storefront in 6.0.0. Maintained for existing installs.",

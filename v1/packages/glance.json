@@ -18,6 +18,7 @@
     ],
     "modes_declared": true,
     "name": "glance",
+    "parent_theme": null,
     "requires_min": "7.0.0",
     "screenshots": [],
     "short_description": "A classifieds theme for comparing ads: read each ad in a side panel without losing your place in the list.",

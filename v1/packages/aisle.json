@@ -17,6 +17,7 @@
     ],
     "modes_declared": true,
     "name": "Aisle",
+    "parent_theme": null,
     "requires_min": "7.1.0",
     "screenshots": [],
     "short_description": "The Shopclass shop theme: a friendly, phone-first store front with search, deals, filters and a clear product page.",
