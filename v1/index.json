@@ -54,7 +54,7 @@
             "general",
             "minimal"
         ],
-        "downloads": 430,
+        "downloads": 431,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-folio/main/screenshot.png",
         "modes": [
             "classifieds"
@@ -80,7 +80,7 @@
             "general",
             "magazine"
         ],
-        "downloads": 0,
+        "downloads": 5,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-gazette/main/screenshot.png",
         "modes": [
             "classifieds"
@@ -98,8 +98,8 @@
             "storefront"
         ],
         "tested_max": null,
-        "updated_at": "2026-12-12T03:53:20Z",
-        "version": "1.0.0"
+        "updated_at": "2026-12-12T04:18:23Z",
+        "version": "1.0.1"
     },
     {
         "author": "Mindstellar",
@@ -108,7 +108,7 @@
             "general",
             "vehicles"
         ],
-        "downloads": 165,
+        "downloads": 166,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-glance/main/screenshot.png",
         "modes": [
             "classifieds"

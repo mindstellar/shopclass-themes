@@ -175,7 +175,7 @@
     ],
     "folio": [
         {
-            "downloads": 21,
+            "downloads": 22,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "f0879405815228a5a00ad69e0ee7af4666ba249b50d58172f54f7c07731a8943",
@@ -290,6 +290,16 @@
             "downloads": 0,
             "requires": "7.1.8",
             "requires_php": "8.2",
+            "sha256": "072b1f89c4101561ca7d2a844973b484ac9876f6aef8a0073502de86734d044c",
+            "size": 418609,
+            "tested": null,
+            "url": "https://github.com/mindstellar/theme-gazette/releases/download/v1.0.1/gazette_1.0.1.zip",
+            "version": "1.0.1"
+        },
+        {
+            "downloads": 5,
+            "requires": "7.1.8",
+            "requires_php": "8.2",
             "sha256": "dc5da33a11bbaad077e616d81c27e5c5a03b9c2f4ca0124624b65d2b8b36ef7e",
             "size": 417505,
             "tested": null,
@@ -299,7 +309,7 @@
     ],
     "glance": [
         {
-            "downloads": 27,
+            "downloads": 28,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "ae522178af5f9113d1be5f22104728cd203449a567bca6ca5244c69dd24f9510",
