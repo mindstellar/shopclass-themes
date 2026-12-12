@@ -5,7 +5,7 @@
             "marketplace",
             "mobile-first"
         ],
-        "downloads": 166,
+        "downloads": 168,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-aisle/main/screenshot.png",
         "modes": [
             "shop"
@@ -32,7 +32,7 @@
         "categories": [
             "general"
         ],
-        "downloads": 1085,
+        "downloads": 1086,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-bender/master/screenshot.png",
         "modes": [
             "classifieds"
@@ -83,7 +83,7 @@
             "general",
             "magazine"
         ],
-        "downloads": 6,
+        "downloads": 10,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-gazette/main/screenshot.png",
         "modes": [
             "classifieds"
@@ -140,7 +140,7 @@
             "general",
             "rtl"
         ],
-        "downloads": 1133,
+        "downloads": 1135,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-storefront/main/screenshot.png",
         "modes": [
             "classifieds"
