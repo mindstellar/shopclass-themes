@@ -1,0 +1,19 @@
+{
+  "$schema": "../schema/external.schema.json",
+  "slug": "gazette",
+  "type": "theme",
+  "source": {
+    "kind": "github-release",
+    "repo": "mindstellar/theme-gazette"
+  },
+  "asset_pattern": "^gazette_.*\\.zip$",
+  "categories": ["magazine", "general"],
+  "tags": ["classifieds", "child-theme", "storefront", "newspaper", "dark-mode"],
+  "short_description": "A Storefront child theme for local classifieds. Arrange the front page like a newspaper and show ads in columns or a photo gallery.",
+  "icon": "https://raw.githubusercontent.com/mindstellar/theme-gazette/main/screenshot.png",
+  "support": {
+    "issues": "https://github.com/mindstellar/theme-gazette/issues",
+    "docs": "https://github.com/mindstellar/theme-gazette#readme"
+  },
+  "license": "GPL-3.0-or-later"
+}
