@@ -1,7 +1,7 @@
 {
     "aisle": [
         {
-            "downloads": 18,
+            "downloads": 19,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "b0a37401273d4830ce740c8bd9811da0338600e05007bd8699177c9a91cee91f",
@@ -283,6 +283,18 @@
             "tested": "6.3",
             "url": "https://github.com/mindstellar/theme-folio/releases/download/v0.1.0/folio_0.1.0.zip",
             "version": "0.1.0"
+        }
+    ],
+    "gazette": [
+        {
+            "downloads": 0,
+            "requires": "7.1.8",
+            "requires_php": "8.2",
+            "sha256": "dc5da33a11bbaad077e616d81c27e5c5a03b9c2f4ca0124624b65d2b8b36ef7e",
+            "size": 417505,
+            "tested": null,
+            "url": "https://github.com/mindstellar/theme-gazette/releases/download/v1.0.0/gazette_1.0.0.zip",
+            "version": "1.0.0"
         }
     ],
     "glance": [

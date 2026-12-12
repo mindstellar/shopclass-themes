@@ -5,7 +5,7 @@
             "marketplace",
             "mobile-first"
         ],
-        "downloads": 154,
+        "downloads": 166,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-aisle/main/screenshot.png",
         "modes": [
             "shop"
@@ -31,7 +31,7 @@
         "categories": [
             "general"
         ],
-        "downloads": 1083,
+        "downloads": 1085,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-bender/master/screenshot.png",
         "modes": [
             "classifieds"
@@ -54,7 +54,7 @@
             "general",
             "minimal"
         ],
-        "downloads": 427,
+        "downloads": 430,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-folio/main/screenshot.png",
         "modes": [
             "classifieds"
@@ -77,11 +77,38 @@
     {
         "author": "Mindstellar",
         "categories": [
+            "general",
+            "magazine"
+        ],
+        "downloads": 0,
+        "icon": "https://raw.githubusercontent.com/mindstellar/theme-gazette/main/screenshot.png",
+        "modes": [
+            "classifieds"
+        ],
+        "modes_declared": true,
+        "name": "Gazette",
+        "requires_min": "7.1.8",
+        "short_description": "A Storefront child theme for local classifieds. Arrange the front page like a newspaper and show ads in columns or a photo gallery.",
+        "slug": "gazette",
+        "tags": [
+            "child-theme",
+            "classifieds",
+            "dark-mode",
+            "newspaper",
+            "storefront"
+        ],
+        "tested_max": null,
+        "updated_at": "2026-12-12T03:53:20Z",
+        "version": "1.0.0"
+    },
+    {
+        "author": "Mindstellar",
+        "categories": [
             "accessibility",
             "general",
             "vehicles"
         ],
-        "downloads": 161,
+        "downloads": 165,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-glance/main/screenshot.png",
         "modes": [
             "classifieds"
@@ -108,7 +135,7 @@
             "general",
             "rtl"
         ],
-        "downloads": 1130,
+        "downloads": 1133,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-storefront/main/screenshot.png",
         "modes": [
             "classifieds"
