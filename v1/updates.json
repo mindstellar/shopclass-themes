@@ -1,7 +1,7 @@
 {
     "aisle": [
         {
-            "downloads": 21,
+            "downloads": 33,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "b0a37401273d4830ce740c8bd9811da0338600e05007bd8699177c9a91cee91f",
@@ -113,7 +113,7 @@
     ],
     "bender": [
         {
-            "downloads": 25,
+            "downloads": 29,
             "requires": "6.0.0",
             "requires_php": "8.0",
             "sha256": "40263896bc143e6c8525cc099771e493f10cf68878985183ef6b783a178cb00b",
@@ -153,7 +153,7 @@
             "version": "3.3.1"
         },
         {
-            "downloads": 125,
+            "downloads": 126,
             "requires": null,
             "requires_php": null,
             "sha256": "62b2fe4a246c80dbc32e40485a7e755d10e6da0c9e20aed989679add7bd38664",
@@ -163,7 +163,7 @@
             "version": "3.3.0"
         },
         {
-            "downloads": 682,
+            "downloads": 685,
             "requires": null,
             "requires_php": null,
             "sha256": "3ff152c0ddee748a14da3f5e1079d1a39dfb6dec9b57d49020a7451a66fd8601",
@@ -175,7 +175,7 @@
     ],
     "folio": [
         {
-            "downloads": 22,
+            "downloads": 26,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "f0879405815228a5a00ad69e0ee7af4666ba249b50d58172f54f7c07731a8943",
@@ -287,7 +287,7 @@
     ],
     "gazette": [
         {
-            "downloads": 4,
+            "downloads": 8,
             "requires": "7.1.8",
             "requires_php": "8.2",
             "sha256": "072b1f89c4101561ca7d2a844973b484ac9876f6aef8a0073502de86734d044c",
@@ -309,7 +309,7 @@
     ],
     "glance": [
         {
-            "downloads": 28,
+            "downloads": 33,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "ae522178af5f9113d1be5f22104728cd203449a567bca6ca5244c69dd24f9510",
@@ -381,7 +381,7 @@
     ],
     "storefront": [
         {
-            "downloads": 46,
+            "downloads": 113,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "5effdd44543f7382b35574fffa42a79d7de3fded44b63d6a903e9e6d74768da8",
