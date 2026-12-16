@@ -5,7 +5,7 @@
             "marketplace",
             "mobile-first"
         ],
-        "downloads": 180,
+        "downloads": 184,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-aisle/main/screenshot.png",
         "modes": [
             "shop"
@@ -83,7 +83,7 @@
             "general",
             "magazine"
         ],
-        "downloads": 14,
+        "downloads": 16,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-gazette/main/screenshot.png",
         "modes": [
             "classifieds"
@@ -140,7 +140,7 @@
             "general",
             "rtl"
         ],
-        "downloads": 1202,
+        "downloads": 1213,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-storefront/main/screenshot.png",
         "modes": [
             "classifieds"
