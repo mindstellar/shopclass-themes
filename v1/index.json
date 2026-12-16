@@ -56,7 +56,7 @@
             "marketplace",
             "mobile-first"
         ],
-        "downloads": 10,
+        "downloads": 14,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-campus/main/screenshot.png",
         "modes": [
             "shop"
@@ -77,6 +77,34 @@
         "tested_max": null,
         "updated_at": "2026-12-16T17:37:12Z",
         "version": "1.0.0-beta4"
+    },
+    {
+        "author": "Mindstellar",
+        "categories": [
+            "jobs",
+            "mobile-first"
+        ],
+        "downloads": 0,
+        "icon": "https://raw.githubusercontent.com/mindstellar/theme-careers/main/screenshot.png",
+        "modes": [
+            "classifieds"
+        ],
+        "modes_declared": true,
+        "name": "Careers",
+        "parent_theme": null,
+        "requires_min": "7.2.0.beta2",
+        "short_description": "A job board theme made for the Jobs plugin: job search, company pages, and candidate and employer dashboards.",
+        "slug": "careers",
+        "tags": [
+            "careers",
+            "dark-mode",
+            "hiring",
+            "job-board",
+            "jobs"
+        ],
+        "tested_max": null,
+        "updated_at": "2026-12-16T18:04:57Z",
+        "version": "1.0.0-beta1"
     },
     {
         "author": "Mindstellar",

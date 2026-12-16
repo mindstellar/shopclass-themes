@@ -185,7 +185,7 @@
     ],
     "campus": [
         {
-            "downloads": 1,
+            "downloads": 2,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "3972e1fc146ac027548a84f3fd400e1787585b10e0a92cba012c9cb5bb23037a",
@@ -195,7 +195,7 @@
             "version": "1.0.0-beta4"
         },
         {
-            "downloads": 4,
+            "downloads": 5,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "ea4d38e59b2fd9aab964176ae5e8bc0c2326196081ec978b8703c55c470e8859",
@@ -205,7 +205,7 @@
             "version": "1.0.0-beta3"
         },
         {
-            "downloads": 2,
+            "downloads": 3,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "09b4af34b090e1ee8a867caa1b768d80059521154df1cf9cab2e65c1129bc6a6",
@@ -215,13 +215,25 @@
             "version": "1.0.0-beta2"
         },
         {
-            "downloads": 3,
+            "downloads": 4,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "aa07ce0cf164cc6078a9a05e305e167cb26a122d7b014456e63dd2e03f89f338",
             "size": 860539,
             "tested": null,
             "url": "https://github.com/mindstellar/theme-campus/releases/download/v1.0.0-beta1/campus_1.0.0-beta1.zip",
+            "version": "1.0.0-beta1"
+        }
+    ],
+    "careers": [
+        {
+            "downloads": 0,
+            "requires": "7.2.0.beta2",
+            "requires_php": "8.2",
+            "sha256": "c990a59fc94dde4219f6d55a740406bec010eafbc6cdd925b88759127b623099",
+            "size": 557957,
+            "tested": null,
+            "url": "https://github.com/mindstellar/theme-careers/releases/download/v1.0.0-beta1/careers_1.0.0-beta1.zip",
             "version": "1.0.0-beta1"
         }
     ],

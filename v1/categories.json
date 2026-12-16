@@ -18,7 +18,7 @@
         "label": "General"
     },
     {
-        "count": 0,
+        "count": 1,
         "description": "Job-board layouts — company profiles, salary and employment-type fields, application flow.",
         "id": "jobs",
         "label": "Jobs"
@@ -42,7 +42,7 @@
         "label": "Minimal"
     },
     {
-        "count": 2,
+        "count": 3,
         "description": "Designed primarily for small viewports, with the desktop layout as the adaptation.",
         "id": "mobile-first",
         "label": "Mobile-first"
