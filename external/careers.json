@@ -1,0 +1,19 @@
+{
+  "$schema": "../schema/external.schema.json",
+  "slug": "careers",
+  "type": "theme",
+  "source": {
+    "kind": "github-release",
+    "repo": "mindstellar/theme-careers"
+  },
+  "asset_pattern": "^careers_.*\\.zip$",
+  "categories": ["jobs", "mobile-first"],
+  "tags": ["jobs", "careers", "job-board", "hiring", "dark-mode"],
+  "short_description": "A job board theme made for the Jobs plugin: job search, company pages, and candidate and employer dashboards.",
+  "icon": "https://raw.githubusercontent.com/mindstellar/theme-careers/main/screenshot.png",
+  "support": {
+    "issues": "https://github.com/mindstellar/theme-careers/issues",
+    "docs": "https://github.com/mindstellar/theme-careers#readme"
+  },
+  "license": "GPL-3.0-or-later"
+}
