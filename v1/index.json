@@ -56,7 +56,7 @@
             "marketplace",
             "mobile-first"
         ],
-        "downloads": 14,
+        "downloads": 15,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-campus/main/screenshot.png",
         "modes": [
             "shop"
@@ -75,8 +75,8 @@
             "shop"
         ],
         "tested_max": null,
-        "updated_at": "2026-12-16T17:37:12Z",
-        "version": "1.0.0-beta4"
+        "updated_at": "2026-12-16T18:26:22Z",
+        "version": "1.0.0-beta5"
     },
     {
         "author": "Mindstellar",
@@ -84,7 +84,7 @@
             "jobs",
             "mobile-first"
         ],
-        "downloads": 0,
+        "downloads": 2,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-careers/main/screenshot.png",
         "modes": [
             "classifieds"

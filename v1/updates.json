@@ -185,7 +185,17 @@
     ],
     "campus": [
         {
-            "downloads": 2,
+            "downloads": 0,
+            "requires": "7.2.0.beta2",
+            "requires_php": "8.2",
+            "sha256": "d9e8dcaacbffb12bf143daa8206ab19f8c1406f55dd3bca55d691b781e222e84",
+            "size": 873126,
+            "tested": null,
+            "url": "https://github.com/mindstellar/theme-campus/releases/download/v1.0.0-beta5/campus_1.0.0-beta5.zip",
+            "version": "1.0.0-beta5"
+        },
+        {
+            "downloads": 3,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "3972e1fc146ac027548a84f3fd400e1787585b10e0a92cba012c9cb5bb23037a",
@@ -227,7 +237,7 @@
     ],
     "careers": [
         {
-            "downloads": 0,
+            "downloads": 2,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "c990a59fc94dde4219f6d55a740406bec010eafbc6cdd925b88759127b623099",
