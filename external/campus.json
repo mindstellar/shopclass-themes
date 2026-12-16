@@ -1,0 +1,19 @@
+{
+  "$schema": "../schema/external.schema.json",
+  "slug": "campus",
+  "type": "theme",
+  "source": {
+    "kind": "github-release",
+    "repo": "mindstellar/theme-campus"
+  },
+  "asset_pattern": "^campus_.*\\.zip$",
+  "categories": ["marketplace", "mobile-first"],
+  "tags": ["courses", "education", "lms", "shop", "dark-mode"],
+  "short_description": "A course-shop theme for the LMS plugin: course pages, lessons, student and teacher dashboards.",
+  "icon": "https://raw.githubusercontent.com/mindstellar/theme-campus/main/screenshot.png",
+  "support": {
+    "issues": "https://github.com/mindstellar/theme-campus/issues",
+    "docs": "https://github.com/mindstellar/theme-campus#readme"
+  },
+  "license": "GPL-3.0-or-later"
+}
