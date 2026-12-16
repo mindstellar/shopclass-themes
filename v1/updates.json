@@ -1,7 +1,7 @@
 {
     "aisle": [
         {
-            "downloads": 0,
+            "downloads": 2,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "7956295f008a28f684a9f01f7053338b4d174f1f31a000563fd5905a9496bb5f",
@@ -183,9 +183,51 @@
             "version": "3.2.3"
         }
     ],
+    "campus": [
+        {
+            "downloads": 1,
+            "requires": "7.2.0.beta2",
+            "requires_php": "8.2",
+            "sha256": "3972e1fc146ac027548a84f3fd400e1787585b10e0a92cba012c9cb5bb23037a",
+            "size": 872833,
+            "tested": null,
+            "url": "https://github.com/mindstellar/theme-campus/releases/download/v1.0.0-beta4/campus_1.0.0-beta4.zip",
+            "version": "1.0.0-beta4"
+        },
+        {
+            "downloads": 4,
+            "requires": "7.1.0",
+            "requires_php": "8.2",
+            "sha256": "ea4d38e59b2fd9aab964176ae5e8bc0c2326196081ec978b8703c55c470e8859",
+            "size": 861198,
+            "tested": null,
+            "url": "https://github.com/mindstellar/theme-campus/releases/download/v1.0.0-beta3/campus_1.0.0-beta3.zip",
+            "version": "1.0.0-beta3"
+        },
+        {
+            "downloads": 2,
+            "requires": "7.1.0",
+            "requires_php": "8.2",
+            "sha256": "09b4af34b090e1ee8a867caa1b768d80059521154df1cf9cab2e65c1129bc6a6",
+            "size": 860785,
+            "tested": null,
+            "url": "https://github.com/mindstellar/theme-campus/releases/download/v1.0.0-beta2/campus_1.0.0-beta2.zip",
+            "version": "1.0.0-beta2"
+        },
+        {
+            "downloads": 3,
+            "requires": "7.1.0",
+            "requires_php": "8.2",
+            "sha256": "aa07ce0cf164cc6078a9a05e305e167cb26a122d7b014456e63dd2e03f89f338",
+            "size": 860539,
+            "tested": null,
+            "url": "https://github.com/mindstellar/theme-campus/releases/download/v1.0.0-beta1/campus_1.0.0-beta1.zip",
+            "version": "1.0.0-beta1"
+        }
+    ],
     "folio": [
         {
-            "downloads": 0,
+            "downloads": 2,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "d47b9aad40b44678402da2132bea86487e5e50b78e04c04a697c21a08d7bbc3d",
@@ -307,7 +349,7 @@
     ],
     "gazette": [
         {
-            "downloads": 0,
+            "downloads": 2,
             "requires": "7.1.8",
             "requires_php": "8.2",
             "sha256": "705eefe2c2b1fec7689b69d528221e96b1d4e87bb94602ba213eb69b094281a8",
@@ -339,7 +381,7 @@
     ],
     "glance": [
         {
-            "downloads": 0,
+            "downloads": 2,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "4b39f2cab7063a6e1a0009dc997aec53f234992ce6f09f9d0102161b5c27deb8",
@@ -421,7 +463,7 @@
     ],
     "storefront": [
         {
-            "downloads": 0,
+            "downloads": 2,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "f7b0de69fbf871f0b7709db77db31eb27c2421168aa88f096de1d328ded2240e",

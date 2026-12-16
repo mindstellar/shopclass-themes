@@ -30,7 +30,7 @@
         "label": "Magazine"
     },
     {
-        "count": 1,
+        "count": 2,
         "description": "Multi-vendor / storefront layouts — seller profiles, product-style grids, shop pages.",
         "id": "marketplace",
         "label": "Marketplace"
@@ -42,7 +42,7 @@
         "label": "Minimal"
     },
     {
-        "count": 1,
+        "count": 2,
         "description": "Designed primarily for small viewports, with the desktop layout as the adaptation.",
         "id": "mobile-first",
         "label": "Mobile-first"

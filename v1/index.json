@@ -5,7 +5,7 @@
             "marketplace",
             "mobile-first"
         ],
-        "downloads": 186,
+        "downloads": 188,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-aisle/main/screenshot.png",
         "modes": [
             "shop"
@@ -53,10 +53,38 @@
     {
         "author": "Mindstellar",
         "categories": [
+            "marketplace",
+            "mobile-first"
+        ],
+        "downloads": 10,
+        "icon": "https://raw.githubusercontent.com/mindstellar/theme-campus/main/screenshot.png",
+        "modes": [
+            "shop"
+        ],
+        "modes_declared": true,
+        "name": "Campus",
+        "parent_theme": null,
+        "requires_min": "7.1.0",
+        "short_description": "A course-shop theme for the LMS plugin: course pages, lessons, student and teacher dashboards.",
+        "slug": "campus",
+        "tags": [
+            "courses",
+            "dark-mode",
+            "education",
+            "lms",
+            "shop"
+        ],
+        "tested_max": null,
+        "updated_at": "2026-12-16T17:37:12Z",
+        "version": "1.0.0-beta4"
+    },
+    {
+        "author": "Mindstellar",
+        "categories": [
             "general",
             "minimal"
         ],
-        "downloads": 435,
+        "downloads": 437,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-folio/main/screenshot.png",
         "modes": [
             "classifieds"
@@ -83,7 +111,7 @@
             "general",
             "magazine"
         ],
-        "downloads": 16,
+        "downloads": 18,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-gazette/main/screenshot.png",
         "modes": [
             "classifieds"
@@ -112,7 +140,7 @@
             "general",
             "vehicles"
         ],
-        "downloads": 171,
+        "downloads": 173,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-glance/main/screenshot.png",
         "modes": [
             "classifieds"
@@ -140,7 +168,7 @@
             "general",
             "rtl"
         ],
-        "downloads": 1142,
+        "downloads": 1144,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-storefront/main/screenshot.png",
         "modes": [
             "classifieds"
