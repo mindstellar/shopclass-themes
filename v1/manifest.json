@@ -1,8 +1,8 @@
 {
-    "core_version": "7.2.0.beta1",
-    "generated_at": "2026-12-12T04:18:23Z",
+    "core_version": "7.2.0.beta2",
+    "generated_at": "2026-12-16T17:38:34Z",
     "package_count": 6,
-    "resolved_version_count": 57,
+    "resolved_version_count": 61,
     "schema_version": "1",
     "type": "theme"
 }

@@ -1,7 +1,17 @@
 {
     "aisle": [
         {
-            "downloads": 37,
+            "downloads": 0,
+            "requires": "7.2.0.beta2",
+            "requires_php": "8.2",
+            "sha256": "7956295f008a28f684a9f01f7053338b4d174f1f31a000563fd5905a9496bb5f",
+            "size": 1157197,
+            "tested": null,
+            "url": "https://github.com/mindstellar/theme-aisle/releases/download/v1.5.0/aisle_1.5.0.zip",
+            "version": "1.5.0"
+        },
+        {
+            "downloads": 39,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "b0a37401273d4830ce740c8bd9811da0338600e05007bd8699177c9a91cee91f",
@@ -175,6 +185,16 @@
     ],
     "folio": [
         {
+            "downloads": 0,
+            "requires": "7.2.0.beta2",
+            "requires_php": "8.2",
+            "sha256": "d47b9aad40b44678402da2132bea86487e5e50b78e04c04a697c21a08d7bbc3d",
+            "size": 178452,
+            "tested": "7.2.0",
+            "url": "https://github.com/mindstellar/theme-folio/releases/download/v0.9.0/folio_0.9.0.zip",
+            "version": "0.9.0"
+        },
+        {
             "downloads": 26,
             "requires": "7.0.0",
             "requires_php": "8.0",
@@ -287,6 +307,16 @@
     ],
     "gazette": [
         {
+            "downloads": 0,
+            "requires": "7.1.8",
+            "requires_php": "8.2",
+            "sha256": "705eefe2c2b1fec7689b69d528221e96b1d4e87bb94602ba213eb69b094281a8",
+            "size": 418752,
+            "tested": null,
+            "url": "https://github.com/mindstellar/theme-gazette/releases/download/v1.0.2/gazette_1.0.2.zip",
+            "version": "1.0.2"
+        },
+        {
             "downloads": 10,
             "requires": "7.1.8",
             "requires_php": "8.2",
@@ -308,6 +338,16 @@
         }
     ],
     "glance": [
+        {
+            "downloads": 0,
+            "requires": "7.2.0.beta2",
+            "requires_php": "8.2",
+            "sha256": "4b39f2cab7063a6e1a0009dc997aec53f234992ce6f09f9d0102161b5c27deb8",
+            "size": 456125,
+            "tested": "7.2.0",
+            "url": "https://github.com/mindstellar/theme-glance/releases/download/v1.4.0/glance_1.4.0.zip",
+            "version": "1.4.0"
+        },
         {
             "downloads": 33,
             "requires": "7.0.0",
@@ -381,7 +421,17 @@
     ],
     "storefront": [
         {
-            "downloads": 124,
+            "downloads": 0,
+            "requires": "7.2.0.beta2",
+            "requires_php": "8.2",
+            "sha256": "f7b0de69fbf871f0b7709db77db31eb27c2421168aa88f096de1d328ded2240e",
+            "size": 386172,
+            "tested": "7.2.0",
+            "url": "https://github.com/mindstellar/theme-storefront/releases/download/v2.8.0/storefront_2.8.0.zip",
+            "version": "2.8.0"
+        },
+        {
+            "downloads": 131,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "5effdd44543f7382b35574fffa42a79d7de3fded44b63d6a903e9e6d74768da8",
@@ -569,16 +619,6 @@
             "tested": "6.4",
             "url": "https://github.com/mindstellar/theme-storefront/releases/download/v1.3.6/storefront_1.3.6.zip",
             "version": "1.3.6"
-        },
-        {
-            "downloads": 78,
-            "requires": "6.0.0",
-            "requires_php": "8.0",
-            "sha256": "e44c0571b87ef047fd923d10e43adcb0a778192769c034fa32ad3fe2a93a792d",
-            "size": 367595,
-            "tested": "6.4",
-            "url": "https://github.com/mindstellar/theme-storefront/releases/download/v1.3.5/storefront_1.3.5.zip",
-            "version": "1.3.5"
         }
     ]
 }
