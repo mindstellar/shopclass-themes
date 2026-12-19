@@ -1,7 +1,7 @@
 {
     "aisle": [
         {
-            "downloads": 5,
+            "downloads": 8,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "7956295f008a28f684a9f01f7053338b4d174f1f31a000563fd5905a9496bb5f",
@@ -11,7 +11,7 @@
             "version": "1.5.0"
         },
         {
-            "downloads": 45,
+            "downloads": 48,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "b0a37401273d4830ce740c8bd9811da0338600e05007bd8699177c9a91cee91f",
@@ -371,7 +371,7 @@
     ],
     "gazette": [
         {
-            "downloads": 4,
+            "downloads": 5,
             "requires": "7.1.8",
             "requires_php": "8.2",
             "sha256": "705eefe2c2b1fec7689b69d528221e96b1d4e87bb94602ba213eb69b094281a8",
@@ -403,7 +403,7 @@
     ],
     "glance": [
         {
-            "downloads": 4,
+            "downloads": 5,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "4b39f2cab7063a6e1a0009dc997aec53f234992ce6f09f9d0102161b5c27deb8",
@@ -413,7 +413,7 @@
             "version": "1.4.0"
         },
         {
-            "downloads": 33,
+            "downloads": 34,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "ae522178af5f9113d1be5f22104728cd203449a567bca6ca5244c69dd24f9510",
@@ -485,7 +485,7 @@
     ],
     "storefront": [
         {
-            "downloads": 7,
+            "downloads": 11,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "f7b0de69fbf871f0b7709db77db31eb27c2421168aa88f096de1d328ded2240e",
@@ -495,7 +495,7 @@
             "version": "2.8.0"
         },
         {
-            "downloads": 162,
+            "downloads": 200,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "5effdd44543f7382b35574fffa42a79d7de3fded44b63d6a903e9e6d74768da8",
@@ -505,7 +505,7 @@
             "version": "2.7.2"
         },
         {
-            "downloads": 18,
+            "downloads": 19,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "36aaaa64fb4c518390b31cfdb3db657bdba166ca8c350fd7a37d59e255a84d0f",
@@ -515,7 +515,7 @@
             "version": "2.7.1"
         },
         {
-            "downloads": 182,
+            "downloads": 183,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "cf45b6cd94d5bf5619512cd131706fdc3004c6da91d640ead0b4945756af95c5",
@@ -525,7 +525,7 @@
             "version": "2.7.0"
         },
         {
-            "downloads": 91,
+            "downloads": 92,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "fc9c9fb2e69c7fd15ccd8642cc7bc3534ec851ab18a3c4f12cd5c945563969ca",
