@@ -5,7 +5,7 @@
             "marketplace",
             "mobile-first"
         ],
-        "downloads": 203,
+        "downloads": 210,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-aisle/main/screenshot.png",
         "modes": [
             "shop"
@@ -75,8 +75,8 @@
             "shop"
         ],
         "tested_max": null,
-        "updated_at": "2026-12-16T18:26:22Z",
-        "version": "1.0.0-beta5"
+        "updated_at": "2026-12-20T09:16:48Z",
+        "version": "1.0.0"
     },
     {
         "author": "Mindstellar",
@@ -103,8 +103,8 @@
             "jobs"
         ],
         "tested_max": null,
-        "updated_at": "2026-12-16T18:04:57Z",
-        "version": "1.0.0-beta1"
+        "updated_at": "2026-12-20T09:16:30Z",
+        "version": "1.0.0"
     },
     {
         "author": "Mindstellar",
@@ -196,7 +196,7 @@
             "general",
             "rtl"
         ],
-        "downloads": 1225,
+        "downloads": 1248,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-storefront/main/screenshot.png",
         "modes": [
             "classifieds"
