@@ -56,7 +56,7 @@
             "marketplace",
             "mobile-first"
         ],
-        "downloads": 22,
+        "downloads": 24,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-campus/main/screenshot.png",
         "modes": [
             "shop"
@@ -64,7 +64,7 @@
         "modes_declared": true,
         "name": "Campus",
         "parent_theme": null,
-        "requires_min": "7.1.0",
+        "requires_min": "7.2.0.beta2",
         "short_description": "A course-shop theme for the LMS plugin: course pages, lessons, student and teacher dashboards.",
         "slug": "campus",
         "tags": [
@@ -84,7 +84,7 @@
             "jobs",
             "mobile-first"
         ],
-        "downloads": 3,
+        "downloads": 5,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-careers/main/screenshot.png",
         "modes": [
             "classifieds"
