@@ -152,6 +152,12 @@ jobs:
             --core-version="${{ steps.core-version.outputs.version }}" \
             --max-versions="${{ github.event.inputs.max_versions || '20' }}"
 
+      # Core picks the newest version that fits a site, betas included, so a beta older
+      # than the package's newest stable release would still reach sites on an older core.
+      - name: Drop pre-releases older than the newest stable release
+        if: steps.builder.outputs.present == 'true'
+        run: php tools/drop-old-betas.php catalog-out/v1
+
       - name: Publish v1/ to the catalog branch
         if: steps.builder.outputs.present == 'true'
         env:
