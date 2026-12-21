@@ -1,7 +1,7 @@
 {
     "aisle": [
         {
-            "downloads": 9,
+            "downloads": 10,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "7956295f008a28f684a9f01f7053338b4d174f1f31a000563fd5905a9496bb5f",
@@ -11,7 +11,7 @@
             "version": "1.5.0"
         },
         {
-            "downloads": 54,
+            "downloads": 55,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "b0a37401273d4830ce740c8bd9811da0338600e05007bd8699177c9a91cee91f",
@@ -185,7 +185,7 @@
     ],
     "campus": [
         {
-            "downloads": 2,
+            "downloads": 4,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "a30ba4455f93b45433320c87b12c93f3882e86e0da1f64405533ed3eb31cd4b2",
@@ -197,7 +197,7 @@
     ],
     "careers": [
         {
-            "downloads": 2,
+            "downloads": 4,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "a7bbfab0b44bbb69a3980bc0e49397d9b9c2d79ca85ecc0367d35697f6ee2c7d",
@@ -331,7 +331,7 @@
     ],
     "gazette": [
         {
-            "downloads": 5,
+            "downloads": 7,
             "requires": "7.1.8",
             "requires_php": "8.2",
             "sha256": "705eefe2c2b1fec7689b69d528221e96b1d4e87bb94602ba213eb69b094281a8",
@@ -445,7 +445,7 @@
     ],
     "storefront": [
         {
-            "downloads": 13,
+            "downloads": 14,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "f7b0de69fbf871f0b7709db77db31eb27c2421168aa88f096de1d328ded2240e",
@@ -455,7 +455,7 @@
             "version": "2.8.0"
         },
         {
-            "downloads": 221,
+            "downloads": 223,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "5effdd44543f7382b35574fffa42a79d7de3fded44b63d6a903e9e6d74768da8",
