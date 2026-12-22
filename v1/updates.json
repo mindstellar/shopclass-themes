@@ -1,7 +1,7 @@
 {
     "aisle": [
         {
-            "downloads": 10,
+            "downloads": 11,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "7956295f008a28f684a9f01f7053338b4d174f1f31a000563fd5905a9496bb5f",
@@ -219,7 +219,7 @@
             "version": "0.9.0"
         },
         {
-            "downloads": 26,
+            "downloads": 27,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "f0879405815228a5a00ad69e0ee7af4666ba249b50d58172f54f7c07731a8943",
@@ -445,7 +445,7 @@
     ],
     "storefront": [
         {
-            "downloads": 14,
+            "downloads": 15,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "f7b0de69fbf871f0b7709db77db31eb27c2421168aa88f096de1d328ded2240e",
@@ -455,7 +455,7 @@
             "version": "2.8.0"
         },
         {
-            "downloads": 223,
+            "downloads": 227,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "5effdd44543f7382b35574fffa42a79d7de3fded44b63d6a903e9e6d74768da8",
