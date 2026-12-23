@@ -5,7 +5,7 @@
             "marketplace",
             "mobile-first"
         ],
-        "downloads": 213,
+        "downloads": 223,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-aisle/main/screenshot.png",
         "modes": [
             "shop"
@@ -56,7 +56,7 @@
             "marketplace",
             "mobile-first"
         ],
-        "downloads": 26,
+        "downloads": 28,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-campus/main/screenshot.png",
         "modes": [
             "shop"
@@ -84,7 +84,7 @@
             "jobs",
             "mobile-first"
         ],
-        "downloads": 8,
+        "downloads": 9,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-careers/main/screenshot.png",
         "modes": [
             "classifieds"
@@ -112,7 +112,7 @@
             "general",
             "minimal"
         ],
-        "downloads": 440,
+        "downloads": 445,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-folio/main/screenshot.png",
         "modes": [
             "classifieds"
@@ -130,8 +130,8 @@
             "typography"
         ],
         "tested_max": "7.2.0",
-        "updated_at": "2026-12-16T17:38:34Z",
-        "version": "0.9.0"
+        "updated_at": "2026-12-22T13:09:50Z",
+        "version": "0.9.1"
     },
     {
         "author": "Mindstellar",
@@ -139,7 +139,7 @@
             "general",
             "magazine"
         ],
-        "downloads": 23,
+        "downloads": 24,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-gazette/main/screenshot.png",
         "modes": [
             "classifieds"
@@ -168,7 +168,7 @@
             "general",
             "vehicles"
         ],
-        "downloads": 177,
+        "downloads": 181,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-glance/main/screenshot.png",
         "modes": [
             "classifieds"
@@ -186,8 +186,8 @@
             "vanilla-js"
         ],
         "tested_max": "7.2.0",
-        "updated_at": "2026-12-16T17:37:16Z",
-        "version": "1.4.0"
+        "updated_at": "2026-12-22T13:10:02Z",
+        "version": "1.4.1"
     },
     {
         "author": "Mindstellar",
@@ -196,7 +196,7 @@
             "general",
             "rtl"
         ],
-        "downloads": 1256,
+        "downloads": 1274,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-storefront/main/screenshot.png",
         "modes": [
             "classifieds"

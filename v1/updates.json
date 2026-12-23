@@ -1,7 +1,7 @@
 {
     "aisle": [
         {
-            "downloads": 11,
+            "downloads": 14,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "7956295f008a28f684a9f01f7053338b4d174f1f31a000563fd5905a9496bb5f",
@@ -11,7 +11,7 @@
             "version": "1.5.0"
         },
         {
-            "downloads": 55,
+            "downloads": 62,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "b0a37401273d4830ce740c8bd9811da0338600e05007bd8699177c9a91cee91f",
@@ -185,7 +185,7 @@
     ],
     "campus": [
         {
-            "downloads": 4,
+            "downloads": 5,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "a30ba4455f93b45433320c87b12c93f3882e86e0da1f64405533ed3eb31cd4b2",
@@ -197,7 +197,7 @@
     ],
     "careers": [
         {
-            "downloads": 4,
+            "downloads": 5,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "a7bbfab0b44bbb69a3980bc0e49397d9b9c2d79ca85ecc0367d35697f6ee2c7d",
@@ -209,7 +209,17 @@
     ],
     "folio": [
         {
-            "downloads": 4,
+            "downloads": 1,
+            "requires": "7.2.0.beta2",
+            "requires_php": "8.2",
+            "sha256": "de338d3caa9a3fb2059ebe5da6028489bbe5aa8b33b2630ba6d246b4743139d6",
+            "size": 178667,
+            "tested": "7.2.0",
+            "url": "https://github.com/mindstellar/theme-folio/releases/download/v0.9.1/folio_0.9.1.zip",
+            "version": "0.9.1"
+        },
+        {
+            "downloads": 5,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "d47b9aad40b44678402da2132bea86487e5e50b78e04c04a697c21a08d7bbc3d",
@@ -219,7 +229,7 @@
             "version": "0.9.0"
         },
         {
-            "downloads": 27,
+            "downloads": 30,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "f0879405815228a5a00ad69e0ee7af4666ba249b50d58172f54f7c07731a8943",
@@ -331,7 +341,7 @@
     ],
     "gazette": [
         {
-            "downloads": 7,
+            "downloads": 8,
             "requires": "7.1.8",
             "requires_php": "8.2",
             "sha256": "705eefe2c2b1fec7689b69d528221e96b1d4e87bb94602ba213eb69b094281a8",
@@ -363,7 +373,17 @@
     ],
     "glance": [
         {
-            "downloads": 5,
+            "downloads": 1,
+            "requires": "7.2.0.beta2",
+            "requires_php": "8.2",
+            "sha256": "0eb8e16b2618c69fde40a78b546ecdc08532892425d0a24e600739246a7cf048",
+            "size": 452603,
+            "tested": "7.2.0",
+            "url": "https://github.com/mindstellar/theme-glance/releases/download/v1.4.1/glance_1.4.1.zip",
+            "version": "1.4.1"
+        },
+        {
+            "downloads": 6,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "4b39f2cab7063a6e1a0009dc997aec53f234992ce6f09f9d0102161b5c27deb8",
@@ -373,7 +393,7 @@
             "version": "1.4.0"
         },
         {
-            "downloads": 34,
+            "downloads": 36,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "ae522178af5f9113d1be5f22104728cd203449a567bca6ca5244c69dd24f9510",
@@ -445,7 +465,7 @@
     ],
     "storefront": [
         {
-            "downloads": 15,
+            "downloads": 17,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "f7b0de69fbf871f0b7709db77db31eb27c2421168aa88f096de1d328ded2240e",
@@ -455,7 +475,7 @@
             "version": "2.8.0"
         },
         {
-            "downloads": 227,
+            "downloads": 243,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "5effdd44543f7382b35574fffa42a79d7de3fded44b63d6a903e9e6d74768da8",
