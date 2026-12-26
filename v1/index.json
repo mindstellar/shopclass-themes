@@ -5,7 +5,7 @@
             "marketplace",
             "mobile-first"
         ],
-        "downloads": 223,
+        "downloads": 255,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-aisle/main/screenshot.png",
         "modes": [
             "shop"
@@ -112,7 +112,7 @@
             "general",
             "minimal"
         ],
-        "downloads": 445,
+        "downloads": 448,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-folio/main/screenshot.png",
         "modes": [
             "classifieds"
@@ -139,7 +139,7 @@
             "general",
             "magazine"
         ],
-        "downloads": 24,
+        "downloads": 25,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-gazette/main/screenshot.png",
         "modes": [
             "classifieds"
@@ -168,7 +168,7 @@
             "general",
             "vehicles"
         ],
-        "downloads": 181,
+        "downloads": 184,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-glance/main/screenshot.png",
         "modes": [
             "classifieds"
@@ -196,7 +196,7 @@
             "general",
             "rtl"
         ],
-        "downloads": 1274,
+        "downloads": 1309,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-storefront/main/screenshot.png",
         "modes": [
             "classifieds"
