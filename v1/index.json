@@ -5,7 +5,7 @@
             "marketplace",
             "mobile-first"
         ],
-        "downloads": 255,
+        "downloads": 276,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-aisle/main/screenshot.png",
         "modes": [
             "shop"
@@ -32,7 +32,7 @@
         "categories": [
             "general"
         ],
-        "downloads": 1095,
+        "downloads": 1099,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-bender/master/screenshot.png",
         "modes": [
             "classifieds"
@@ -56,7 +56,7 @@
             "marketplace",
             "mobile-first"
         ],
-        "downloads": 28,
+        "downloads": 30,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-campus/main/screenshot.png",
         "modes": [
             "shop"
@@ -84,7 +84,7 @@
             "jobs",
             "mobile-first"
         ],
-        "downloads": 9,
+        "downloads": 11,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-careers/main/screenshot.png",
         "modes": [
             "classifieds"
@@ -112,7 +112,7 @@
             "general",
             "minimal"
         ],
-        "downloads": 448,
+        "downloads": 451,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-folio/main/screenshot.png",
         "modes": [
             "classifieds"
@@ -139,7 +139,7 @@
             "general",
             "magazine"
         ],
-        "downloads": 25,
+        "downloads": 27,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-gazette/main/screenshot.png",
         "modes": [
             "classifieds"
@@ -168,7 +168,7 @@
             "general",
             "vehicles"
         ],
-        "downloads": 184,
+        "downloads": 187,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-glance/main/screenshot.png",
         "modes": [
             "classifieds"
@@ -196,7 +196,7 @@
             "general",
             "rtl"
         ],
-        "downloads": 1309,
+        "downloads": 1331,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-storefront/main/screenshot.png",
         "modes": [
             "classifieds"
