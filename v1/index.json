@@ -5,7 +5,7 @@
             "marketplace",
             "mobile-first"
         ],
-        "downloads": 285,
+        "downloads": 312,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-aisle/main/screenshot.png",
         "modes": [
             "shop"
@@ -24,15 +24,15 @@
             "store"
         ],
         "tested_max": null,
-        "updated_at": "2026-12-16T17:36:42Z",
-        "version": "1.5.0"
+        "updated_at": "2026-12-31T05:40:25Z",
+        "version": "1.5.1"
     },
     {
         "author": "Shopclass",
         "categories": [
             "general"
         ],
-        "downloads": 1103,
+        "downloads": 1118,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-bender/master/screenshot.png",
         "modes": [
             "classifieds"
@@ -56,7 +56,7 @@
             "marketplace",
             "mobile-first"
         ],
-        "downloads": 30,
+        "downloads": 42,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-campus/main/screenshot.png",
         "modes": [
             "shop"
@@ -84,7 +84,7 @@
             "jobs",
             "mobile-first"
         ],
-        "downloads": 11,
+        "downloads": 15,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-careers/main/screenshot.png",
         "modes": [
             "classifieds"
@@ -112,7 +112,7 @@
             "general",
             "minimal"
         ],
-        "downloads": 451,
+        "downloads": 478,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-folio/main/screenshot.png",
         "modes": [
             "classifieds"
@@ -139,7 +139,7 @@
             "general",
             "magazine"
         ],
-        "downloads": 28,
+        "downloads": 35,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-gazette/main/screenshot.png",
         "modes": [
             "classifieds"
@@ -168,7 +168,7 @@
             "general",
             "vehicles"
         ],
-        "downloads": 188,
+        "downloads": 207,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-glance/main/screenshot.png",
         "modes": [
             "classifieds"
@@ -196,7 +196,7 @@
             "general",
             "rtl"
         ],
-        "downloads": 1343,
+        "downloads": 1339,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-storefront/main/screenshot.png",
         "modes": [
             "classifieds"
@@ -204,7 +204,7 @@
         "modes_declared": true,
         "name": "storefront",
         "parent_theme": null,
-        "requires_min": "6.0.0",
+        "requires_min": "6.4.0",
         "short_description": "The bundled default Shopclass theme since 6.0.0 — a modern, responsive, vanilla-JS classifieds front end with automatic RTL and WCAG 2.1 AA contrast.",
         "slug": "storefront",
         "tags": [
@@ -213,7 +213,7 @@
             "vanilla-js"
         ],
         "tested_max": "7.2.0",
-        "updated_at": "2026-12-16T17:36:38Z",
-        "version": "2.8.0"
+        "updated_at": "2026-12-31T05:40:34Z",
+        "version": "2.8.1"
     }
 ]

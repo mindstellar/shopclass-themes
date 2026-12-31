@@ -1,7 +1,17 @@
 {
     "aisle": [
         {
-            "downloads": 33,
+            "downloads": 0,
+            "requires": "7.2.0.beta2",
+            "requires_php": "8.2",
+            "sha256": "a0d05418bfc1a6804e8dbba95286e20d9ab32d95d11d505782a191fa48083b3e",
+            "size": 1157915,
+            "tested": null,
+            "url": "https://github.com/mindstellar/theme-aisle/releases/download/v1.5.1/aisle_1.5.1.zip",
+            "version": "1.5.1"
+        },
+        {
+            "downloads": 37,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "7956295f008a28f684a9f01f7053338b4d174f1f31a000563fd5905a9496bb5f",
@@ -11,7 +21,7 @@
             "version": "1.5.0"
         },
         {
-            "downloads": 105,
+            "downloads": 108,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "b0a37401273d4830ce740c8bd9811da0338600e05007bd8699177c9a91cee91f",
@@ -21,7 +31,7 @@
             "version": "1.4.5"
         },
         {
-            "downloads": 22,
+            "downloads": 24,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "d368fdf7f1ff3abda915121f1cdc096ffa1d4e5d880b26ebb57026d4c8f0ba19",
@@ -31,7 +41,7 @@
             "version": "1.4.4"
         },
         {
-            "downloads": 8,
+            "downloads": 10,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "e0439c0ca708ee41300f85c68e50a8127ad9cba7763b7e770b41805896f076bd",
@@ -41,7 +51,7 @@
             "version": "1.4.3"
         },
         {
-            "downloads": 12,
+            "downloads": 14,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "adbd44cc6b5578baba6602fdddad74a8bdf517200e88f86725a6696c1004d2a7",
@@ -51,7 +61,7 @@
             "version": "1.4.2"
         },
         {
-            "downloads": 26,
+            "downloads": 28,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "10441ec28f312b72b83aaf31fc69076c4928b209933b9cdb4c31f51f9bd79519",
@@ -61,7 +71,7 @@
             "version": "1.4.1"
         },
         {
-            "downloads": 6,
+            "downloads": 8,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "303e2154b551946afe3cd4f04d161dc23aff02738d72a36dfbb76076e80d2267",
@@ -71,7 +81,7 @@
             "version": "1.4.0"
         },
         {
-            "downloads": 6,
+            "downloads": 8,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "3067069ee506b17ee548a37d9097f325c5674ea84406e2fef5020a704dccdd36",
@@ -81,7 +91,7 @@
             "version": "1.3.1"
         },
         {
-            "downloads": 42,
+            "downloads": 44,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "75c19831de8c5b810c23e3e764aed2050f3f3ed79db88768c10507b388b9f953",
@@ -91,7 +101,7 @@
             "version": "1.3.0"
         },
         {
-            "downloads": 5,
+            "downloads": 7,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "4cb56bab407227eeef4f8a1d06a3326538067c58d25e196afb49b6627ef93a1f",
@@ -101,7 +111,7 @@
             "version": "1.2.0"
         },
         {
-            "downloads": 8,
+            "downloads": 10,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "68f2e6543402f36c946a517df9fc2552ab14ae94967168868d0a59db4404798a",
@@ -111,7 +121,7 @@
             "version": "1.1.0"
         },
         {
-            "downloads": 12,
+            "downloads": 14,
             "requires": "7.1.0",
             "requires_php": "8.2",
             "sha256": "919c5728cb08bccce80257c8c0e73f8231d4bdcf5524e5d69f2063dc0162e57b",
@@ -123,7 +133,7 @@
     ],
     "bender": [
         {
-            "downloads": 31,
+            "downloads": 34,
             "requires": "6.0.0",
             "requires_php": "8.0",
             "sha256": "40263896bc143e6c8525cc099771e493f10cf68878985183ef6b783a178cb00b",
@@ -133,7 +143,7 @@
             "version": "3.3.4"
         },
         {
-            "downloads": 67,
+            "downloads": 69,
             "requires": "6.0.0",
             "requires_php": "8.0",
             "sha256": "350f5edb19fe9ee4715a4c27427ce274e734adaadc1f101647f0ad3220928a1f",
@@ -143,7 +153,7 @@
             "version": "3.3.3"
         },
         {
-            "downloads": 51,
+            "downloads": 53,
             "requires": "6.0.0",
             "requires_php": "8.0",
             "sha256": "28bc28482045db9f79cfcb8553a2ca41989ada7be52f55c59c20a2f75071e713",
@@ -153,7 +163,7 @@
             "version": "3.3.2"
         },
         {
-            "downloads": 136,
+            "downloads": 138,
             "requires": "6.0.0",
             "requires_php": "8.0",
             "sha256": "ddea193db8c3aac311176886215e48fae5b4a47a01bb9bcd547a1e4734545075",
@@ -163,7 +173,7 @@
             "version": "3.3.1"
         },
         {
-            "downloads": 127,
+            "downloads": 129,
             "requires": null,
             "requires_php": null,
             "sha256": "62b2fe4a246c80dbc32e40485a7e755d10e6da0c9e20aed989679add7bd38664",
@@ -173,7 +183,7 @@
             "version": "3.3.0"
         },
         {
-            "downloads": 691,
+            "downloads": 695,
             "requires": null,
             "requires_php": null,
             "sha256": "3ff152c0ddee748a14da3f5e1079d1a39dfb6dec9b57d49020a7451a66fd8601",
@@ -185,7 +195,7 @@
     ],
     "campus": [
         {
-            "downloads": 7,
+            "downloads": 9,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "a30ba4455f93b45433320c87b12c93f3882e86e0da1f64405533ed3eb31cd4b2",
@@ -197,7 +207,7 @@
     ],
     "careers": [
         {
-            "downloads": 7,
+            "downloads": 9,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "a7bbfab0b44bbb69a3980bc0e49397d9b9c2d79ca85ecc0367d35697f6ee2c7d",
@@ -209,7 +219,7 @@
     ],
     "folio": [
         {
-            "downloads": 6,
+            "downloads": 9,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "de338d3caa9a3fb2059ebe5da6028489bbe5aa8b33b2630ba6d246b4743139d6",
@@ -219,7 +229,7 @@
             "version": "0.9.1"
         },
         {
-            "downloads": 5,
+            "downloads": 7,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "d47b9aad40b44678402da2132bea86487e5e50b78e04c04a697c21a08d7bbc3d",
@@ -229,7 +239,7 @@
             "version": "0.9.0"
         },
         {
-            "downloads": 31,
+            "downloads": 33,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "f0879405815228a5a00ad69e0ee7af4666ba249b50d58172f54f7c07731a8943",
@@ -239,7 +249,7 @@
             "version": "0.8.0"
         },
         {
-            "downloads": 13,
+            "downloads": 15,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "5889e905b8f7921ea79f43509a546f5751cf1d4c4576fb6ccf4bbaa29b979622",
@@ -249,7 +259,7 @@
             "version": "0.7.1"
         },
         {
-            "downloads": 11,
+            "downloads": 13,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "b60d461ba265708429b7b945bc2351a37656e80e9ddf499d7bbc6dbbb0afba3a",
@@ -259,7 +269,7 @@
             "version": "0.7.0"
         },
         {
-            "downloads": 24,
+            "downloads": 26,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "508da7b9f70ea5c4a51095b406d65ff76318cfb2b6df5194d112f34f68e08dab",
@@ -269,7 +279,7 @@
             "version": "0.6.1"
         },
         {
-            "downloads": 21,
+            "downloads": 23,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "d3310f85e71a149719a10175a743d0a42fc0d580b83bb89efafd87f05c66ef8f",
@@ -279,7 +289,7 @@
             "version": "0.6.0"
         },
         {
-            "downloads": 28,
+            "downloads": 30,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "275741a193b33d62bbd045c45dd558517c7243a060db218863c1c41ede5a2fa8",
@@ -289,7 +299,7 @@
             "version": "0.5.0"
         },
         {
-            "downloads": 60,
+            "downloads": 62,
             "requires": "6.3.0",
             "requires_php": "8.0",
             "sha256": "a23054d1b142fefa9f4e70f4c622ae69c5fa8d3d8f2db24f39c3c9f711347f34",
@@ -299,7 +309,7 @@
             "version": "0.4.3"
         },
         {
-            "downloads": 48,
+            "downloads": 50,
             "requires": "6.3.0",
             "requires_php": "8.0",
             "sha256": "b404c7981be22c4af851cf92e98e3bf579a63369ac4561e414a540f9bd464759",
@@ -309,7 +319,7 @@
             "version": "0.4.2"
         },
         {
-            "downloads": 74,
+            "downloads": 76,
             "requires": "6.3.0",
             "requires_php": "8.0",
             "sha256": "58cf62f41f25f808a8207230904d2729d9aa9086dc29fda5be63c7fbc59769f8",
@@ -319,7 +329,7 @@
             "version": "0.4.1"
         },
         {
-            "downloads": 63,
+            "downloads": 65,
             "requires": "6.3.0",
             "requires_php": "8.0",
             "sha256": "305deafa794b85711dbccb6f44cb5f2fb3760b0c97eecb02ce2f45edced400c4",
@@ -329,7 +339,7 @@
             "version": "0.4.0"
         },
         {
-            "downloads": 67,
+            "downloads": 69,
             "requires": "6.3.0",
             "requires_php": "8.0",
             "sha256": "0585f49f817bbbb0471bc7874b45a78655c9a62adcee43049940446b7e9a8dcc",
@@ -341,7 +351,7 @@
     ],
     "gazette": [
         {
-            "downloads": 12,
+            "downloads": 15,
             "requires": "7.1.8",
             "requires_php": "8.2",
             "sha256": "705eefe2c2b1fec7689b69d528221e96b1d4e87bb94602ba213eb69b094281a8",
@@ -351,7 +361,7 @@
             "version": "1.0.2"
         },
         {
-            "downloads": 10,
+            "downloads": 12,
             "requires": "7.1.8",
             "requires_php": "8.2",
             "sha256": "072b1f89c4101561ca7d2a844973b484ac9876f6aef8a0073502de86734d044c",
@@ -361,7 +371,7 @@
             "version": "1.0.1"
         },
         {
-            "downloads": 6,
+            "downloads": 8,
             "requires": "7.1.8",
             "requires_php": "8.2",
             "sha256": "dc5da33a11bbaad077e616d81c27e5c5a03b9c2f4ca0124624b65d2b8b36ef7e",
@@ -373,7 +383,7 @@
     ],
     "glance": [
         {
-            "downloads": 7,
+            "downloads": 10,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "0eb8e16b2618c69fde40a78b546ecdc08532892425d0a24e600739246a7cf048",
@@ -383,7 +393,7 @@
             "version": "1.4.1"
         },
         {
-            "downloads": 6,
+            "downloads": 8,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "4b39f2cab7063a6e1a0009dc997aec53f234992ce6f09f9d0102161b5c27deb8",
@@ -393,7 +403,7 @@
             "version": "1.4.0"
         },
         {
-            "downloads": 37,
+            "downloads": 39,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "ae522178af5f9113d1be5f22104728cd203449a567bca6ca5244c69dd24f9510",
@@ -403,7 +413,7 @@
             "version": "1.3.0"
         },
         {
-            "downloads": 14,
+            "downloads": 16,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "702ef3a1d706efcbb5bdb291b65c2405c5efad929fdbf4acd480ad45d5425beb",
@@ -413,7 +423,7 @@
             "version": "1.2.1"
         },
         {
-            "downloads": 11,
+            "downloads": 13,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "a2d675fa4c618f0840aec70b561724f9279345b860e67f21dfd7021f30e3c1af",
@@ -423,7 +433,7 @@
             "version": "1.2.0"
         },
         {
-            "downloads": 25,
+            "downloads": 27,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "18a69f169bb2b17a1e6e2f4ba84472c4960ac4aefcf2d446487427be0ddaddb0",
@@ -433,7 +443,7 @@
             "version": "1.1.1"
         },
         {
-            "downloads": 19,
+            "downloads": 21,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "9812f456efb1377590d4cb967c4e2461ec27e5f51bd3f79c53fdac1fa2dfc4dd",
@@ -443,7 +453,7 @@
             "version": "1.1.0"
         },
         {
-            "downloads": 37,
+            "downloads": 39,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "abfdeac062367f0be4b46ac7d94bd9df60cb4d0005b3b6e4941a3c73049658fc",
@@ -453,7 +463,7 @@
             "version": "1.0.1"
         },
         {
-            "downloads": 32,
+            "downloads": 34,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "285f8af29cc29b7b51a23a77e60fde80c464af909a391bf90c11ed5859eadb51",
@@ -465,7 +475,17 @@
     ],
     "storefront": [
         {
-            "downloads": 37,
+            "downloads": 0,
+            "requires": "7.2.0.beta2",
+            "requires_php": "8.2",
+            "sha256": "3a065105d5a27efbb1d56072077d6e32395c0bb76cb2e575e2bdd3611a874346",
+            "size": 387151,
+            "tested": "7.2.0",
+            "url": "https://github.com/mindstellar/theme-storefront/releases/download/v2.8.1/storefront_2.8.1.zip",
+            "version": "2.8.1"
+        },
+        {
+            "downloads": 42,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "f7b0de69fbf871f0b7709db77db31eb27c2421168aa88f096de1d328ded2240e",
@@ -475,7 +495,7 @@
             "version": "2.8.0"
         },
         {
-            "downloads": 290,
+            "downloads": 293,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "5effdd44543f7382b35574fffa42a79d7de3fded44b63d6a903e9e6d74768da8",
@@ -485,7 +505,7 @@
             "version": "2.7.2"
         },
         {
-            "downloads": 19,
+            "downloads": 21,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "36aaaa64fb4c518390b31cfdb3db657bdba166ca8c350fd7a37d59e255a84d0f",
@@ -495,7 +515,7 @@
             "version": "2.7.1"
         },
         {
-            "downloads": 183,
+            "downloads": 185,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "cf45b6cd94d5bf5619512cd131706fdc3004c6da91d640ead0b4945756af95c5",
@@ -505,7 +525,7 @@
             "version": "2.7.0"
         },
         {
-            "downloads": 92,
+            "downloads": 94,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "fc9c9fb2e69c7fd15ccd8642cc7bc3534ec851ab18a3c4f12cd5c945563969ca",
@@ -515,7 +535,7 @@
             "version": "2.6.1"
         },
         {
-            "downloads": 38,
+            "downloads": 40,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "58bc6023facbd05af5026a97828bb68d5a4a3b0777c3c9c74787b4ffae4baa80",
@@ -525,7 +545,7 @@
             "version": "2.6.0"
         },
         {
-            "downloads": 10,
+            "downloads": 12,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "d1012836d4dba2f2a8cf8cd9ae59241254c9ab59368978c9be67ba4f8630cbe3",
@@ -535,7 +555,7 @@
             "version": "2.5.0"
         },
         {
-            "downloads": 141,
+            "downloads": 143,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "ce1846e9a110279e74b264f28b117254e068d02a005161ccd9cb0c24c4142353",
@@ -545,7 +565,7 @@
             "version": "2.4.0"
         },
         {
-            "downloads": 40,
+            "downloads": 42,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "a64642b58684c14af61d3f0d9e9c2cdf110b16c34a63123e838d681ec394e1c5",
@@ -555,7 +575,7 @@
             "version": "2.3.0"
         },
         {
-            "downloads": 33,
+            "downloads": 35,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "108271635b3c4ff8a16ea1c45db743571aff77998d43f704cb4fd8e5c4918f3d",
@@ -565,7 +585,7 @@
             "version": "2.2.3"
         },
         {
-            "downloads": 18,
+            "downloads": 20,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "654e238db5cc341db9d2d647ee822036637444634d74094e98cd61bacade6cb0",
@@ -575,7 +595,7 @@
             "version": "2.2.2"
         },
         {
-            "downloads": 28,
+            "downloads": 30,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "27548330815d265a8ceef03dd1c830e9cc2100f449ee22b498234f544e18c940",
@@ -585,7 +605,7 @@
             "version": "2.2.1"
         },
         {
-            "downloads": 29,
+            "downloads": 31,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "09b1e4f455ffe3cf9e7f67ff0e12096fc140c0c1a557690ff796a2e51f46904d",
@@ -595,7 +615,7 @@
             "version": "2.2.0"
         },
         {
-            "downloads": 34,
+            "downloads": 36,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "1b322e4736424398d3167bd7d4c912453b1be889ab550c4a164d7cd76f305f03",
@@ -605,7 +625,7 @@
             "version": "2.1.1"
         },
         {
-            "downloads": 57,
+            "downloads": 59,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "af39f9ac972ebc25e73a1ffcc7d76784198f512214c0aa485544ade0e6846c84",
@@ -615,7 +635,7 @@
             "version": "2.1.0"
         },
         {
-            "downloads": 42,
+            "downloads": 44,
             "requires": "6.4.0",
             "requires_php": "8.0",
             "sha256": "2a49d057c036ed84d7b344f087ffd6c367e90dcdde078c9e58b785711e060837",
@@ -625,7 +645,7 @@
             "version": "2.0.3"
         },
         {
-            "downloads": 37,
+            "downloads": 39,
             "requires": "6.4.0",
             "requires_php": "8.0",
             "sha256": "bb8f18dc877e4a31a7519c39922554803df88b95d2788ff682469278187050b9",
@@ -635,7 +655,7 @@
             "version": "2.0.2"
         },
         {
-            "downloads": 121,
+            "downloads": 123,
             "requires": "6.4.0",
             "requires_php": "8.0",
             "sha256": "0bf48007cfa45d9f5a5f134e6e9f2993963ccd61a7444da16abe85f0da98c497",
@@ -645,7 +665,7 @@
             "version": "2.0.1"
         },
         {
-            "downloads": 48,
+            "downloads": 50,
             "requires": "6.4.0",
             "requires_php": "8.0",
             "sha256": "0fba02e80a9d17cc8d7bfc6e6863ccc76c0c423d086d49efa18f4a209b749966",
@@ -653,16 +673,6 @@
             "tested": "6.4.0",
             "url": "https://github.com/mindstellar/theme-storefront/releases/download/v2.0.0/storefront_2.0.0.zip",
             "version": "2.0.0"
-        },
-        {
-            "downloads": 46,
-            "requires": "6.0.0",
-            "requires_php": "8.0",
-            "sha256": "de03641fc6bb953407d4495e05a54a555eee95ce9cbb94580f1ec9debed9f075",
-            "size": 367807,
-            "tested": "6.4",
-            "url": "https://github.com/mindstellar/theme-storefront/releases/download/v1.3.6/storefront_1.3.6.zip",
-            "version": "1.3.6"
         }
     ]
 }
