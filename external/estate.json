@@ -1,0 +1,19 @@
+{
+  "$schema": "../schema/external.schema.json",
+  "slug": "estate",
+  "type": "theme",
+  "source": {
+    "kind": "github-release",
+    "repo": "mindstellar/theme-estate"
+  },
+  "asset_pattern": "^estate_.*\\.zip$",
+  "categories": ["real-estate", "mobile-first"],
+  "tags": ["real-estate", "property", "rentals", "map", "dark-mode"],
+  "short_description": "A real estate theme: homes for sale and rent, map search, viewings and floor plans.",
+  "icon": "https://raw.githubusercontent.com/mindstellar/theme-estate/main/screenshot.png",
+  "license": "GPL-3.0-or-later",
+  "support": {
+    "issues": "https://github.com/mindstellar/theme-estate/issues",
+    "docs": "https://github.com/mindstellar/theme-estate#readme"
+  }
+}
