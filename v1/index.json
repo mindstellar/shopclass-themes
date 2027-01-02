@@ -112,7 +112,7 @@
             "mobile-first",
             "real-estate"
         ],
-        "downloads": 4,
+        "downloads": 12,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-estate/main/screenshot.png",
         "modes": [
             "classifieds"
@@ -224,7 +224,7 @@
             "general",
             "rtl"
         ],
-        "downloads": 1366,
+        "downloads": 1367,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-storefront/main/screenshot.png",
         "modes": [
             "classifieds"

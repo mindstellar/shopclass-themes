@@ -219,7 +219,7 @@
     ],
     "estate": [
         {
-            "downloads": 0,
+            "downloads": 6,
             "requires": "7.2.0.rc3",
             "requires_php": "8.2",
             "sha256": "9c4f450676ea4702f7ea5a7d2a8b54213d991e7828775f492cf00af5d2073935",
@@ -229,7 +229,7 @@
             "version": "0.6.3"
         },
         {
-            "downloads": 4,
+            "downloads": 6,
             "requires": "7.2.0.rc3",
             "requires_php": "8.2",
             "sha256": "9682edecb4191c83c4bd59e53460ecc7226368cf00e2104593371c5562dc3577",
@@ -517,7 +517,7 @@
             "version": "2.8.0"
         },
         {
-            "downloads": 297,
+            "downloads": 298,
             "requires": "7.0.0",
             "requires_php": "8.0",
             "sha256": "5effdd44543f7382b35574fffa42a79d7de3fded44b63d6a903e9e6d74768da8",
