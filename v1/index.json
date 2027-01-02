@@ -112,7 +112,7 @@
             "mobile-first",
             "real-estate"
         ],
-        "downloads": 0,
+        "downloads": 4,
         "icon": "https://raw.githubusercontent.com/mindstellar/theme-estate/main/screenshot.png",
         "modes": [
             "classifieds"
@@ -131,8 +131,8 @@
             "rentals"
         ],
         "tested_max": "7.2.1",
-        "updated_at": "2027-01-02T04:47:49Z",
-        "version": "0.6.2"
+        "updated_at": "2027-01-02T05:50:28Z",
+        "version": "0.6.3"
     },
     {
         "author": "Mindstellar",
