@@ -42,13 +42,13 @@
         "label": "Minimal"
     },
     {
-        "count": 3,
+        "count": 4,
         "description": "Designed primarily for small viewports, with the desktop layout as the adaptation.",
         "id": "mobile-first",
         "label": "Mobile-first"
     },
     {
-        "count": 0,
+        "count": 1,
         "description": "Property listing layouts — galleries, maps, floor plans, and structured specs.",
         "id": "real-estate",
         "label": "Real Estate"

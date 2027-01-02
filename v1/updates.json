@@ -1,7 +1,7 @@
 {
     "aisle": [
         {
-            "downloads": 9,
+            "downloads": 22,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "a0d05418bfc1a6804e8dbba95286e20d9ab32d95d11d505782a191fa48083b3e",
@@ -217,9 +217,21 @@
             "version": "1.0.0"
         }
     ],
+    "estate": [
+        {
+            "downloads": 0,
+            "requires": "7.2.0.rc3",
+            "requires_php": "8.2",
+            "sha256": "9682edecb4191c83c4bd59e53460ecc7226368cf00e2104593371c5562dc3577",
+            "size": 694766,
+            "tested": "7.2.1",
+            "url": "https://github.com/mindstellar/theme-estate/releases/download/v0.6.2/estate_0.6.2.zip",
+            "version": "0.6.2"
+        }
+    ],
     "folio": [
         {
-            "downloads": 9,
+            "downloads": 10,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "de338d3caa9a3fb2059ebe5da6028489bbe5aa8b33b2630ba6d246b4743139d6",
@@ -383,7 +395,7 @@
     ],
     "glance": [
         {
-            "downloads": 10,
+            "downloads": 11,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "0eb8e16b2618c69fde40a78b546ecdc08532892425d0a24e600739246a7cf048",
@@ -475,7 +487,7 @@
     ],
     "storefront": [
         {
-            "downloads": 8,
+            "downloads": 21,
             "requires": "7.2.0.beta2",
             "requires_php": "8.2",
             "sha256": "3a065105d5a27efbb1d56072077d6e32395c0bb76cb2e575e2bdd3611a874346",
